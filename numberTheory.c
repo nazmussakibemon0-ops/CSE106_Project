@@ -1,7 +1,7 @@
 #include "numberTheory.h"
 
-#define GCD_MAX 1000000000000000000LL   /* 10^18 */
-#define PRIME_MAX 1000000000000LL       /* 10^12 */
+#define GCD_MAX 1000000000000000000LL 
+#define PRIME_MAX 1000000000000LL     
 
 long long GCD(long long a, long long b)
 {
